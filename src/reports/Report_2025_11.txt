@@ -1,0 +1,15 @@
+Personal Expense Tracker - Monthly Report
+Month: November 2025
+==========================================
+
+Category-wise Summary:
+  Shopping        : 15.00
+  Food            : 10.00
+
+Grand Total: 25.00
+
+Detailed Expenses:
+Date         | Amount     | Category     | Note
+------------------------------------------------------------
+2025-11-22   | 15.00      | Shopping     | Stationary
+2025-11-22   | 10.00      | Food         | 
